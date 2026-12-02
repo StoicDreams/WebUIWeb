@@ -1,6 +1,6 @@
 # Web UI Website - Stoic Dreams
 
-[Version: 0.11.26](https://github.com/StoicDreams/WebUIWeb)
+[Version: 0.11.27](https://github.com/StoicDreams/WebUIWeb)
 
 [View the site - webui.stoicdreams.com](https://webui.stoicdreams.com)
 
@@ -46,4 +46,9 @@ Pushing to `main` deploys the site.
 
 ## License
 
-[MIT](LICENSE)
+Licensed under either of, at your option:
+
+- the MIT License ([LICENSE-MIT](LICENSE-MIT))
+- the Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
+
+Unless you say otherwise, any contribution you submit for inclusion in this work, as defined in the Apache-2.0 license, is dual licensed as above, without any additional terms or conditions.
