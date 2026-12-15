@@ -184,7 +184,7 @@
             },
             {
                 "name": "About",
-                "icon": "info-circle",
+                "icon": "info",
                 "url": "/about"
             },
             {
@@ -194,12 +194,12 @@
             },
             {
                 "name": "Privacy Policy",
-                "icon": "shield-alt",
+                "icon": "shield",
                 "url": "/privacy"
             },
             {
                 "name": "Terms of Service",
-                "icon": "file-contract",
+                "icon": "scale-balanced",
                 "url": "/terms"
             }
         ]
